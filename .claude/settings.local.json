@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/300380/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/a403c78c-98fa-43cb-b0b3-bdc6a5cdcf5f/c7d69dc7-34e3-425b-98ed-376ba5a1e32b/skills/docx/**)",
+      "Bash(python scripts/office/unpack.py \"D:\\\\AD\\\\AD_GPO_RECOMENDATIONS.docx\" \"D:\\\\AD\\\\unpacked_gpo/\")",
+      "Bash(pandoc \"D:\\\\AD\\\\AD_GPO_RECOMENDATIONS.docx\" -t markdown)",
+      "Bash(python3 -c ' *)",
+      "Bash(npm list *)",
+      "PowerShell(node --version)",
+      "PowerShell(npm list -g docx 2>$null)",
+      "PowerShell($word = New-Object -ComObject Word.Application; $word.Visible = $false; Write-Output \"Word available: $\\($word.Version\\)\"; $word.Quit\\(\\))",
+      "Skill(claude-api)",
+      "Skill(claude-api:*)"
+    ]
+  }
+}
